@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frugalu Privacy Policy</title>
+<meta name="description" content="How Frugalu handles your data: everything stays on your phone, encrypted.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<header><a class="brand" href="/">Frugalu</a></header>
+<h1>Frugalu Privacy Policy</h1>
+<p class="meta">Effective: [date of publication] &middot; Developer: mave37 &middot; Contact: <a href="mailto:hello@frugalu.app">hello@frugalu.app</a></p>
+
+<p>Frugalu is a personal finance tracker for India. Your financial data stays on your phone, encrypted. Frugalu has no internet permission, so it cannot send your data to us or to anyone else. We do not collect, receive, sell or share your personal data.</p>
+
+<h2>1. What Frugalu stores on your phone</h2>
+<p>Frugalu stores only what you add or allow, in an encrypted database on your phone:</p>
+<ul>
+<li>Accounts, cards, wallets and cash you add (names, bank, type, last digits of the account or card number, opening balance). Frugalu never asks for full account or card numbers, net banking passwords or bank credentials.</li>
+<li>Transactions (amount, date, merchant, category, notes, tags), rules you create, and a history of your changes.</li>
+<li><strong>Bank SMS, if you allow SMS reading.</strong> Frugalu reads transaction messages from banks, cards and wallets to add entries automatically. It saves the amount, date, last digits, merchant, reference and the message text with the entry. Other SMS (OTPs, offers, personal messages) are only told apart from bank messages and are never stored. Senders you choose to ignore are never read.</li>
+<li><strong>Statements you import</strong> (PDF, CSV or TXT). The file is read in memory and not kept; only the statement lines are saved. If a PDF is password-protected, its password is saved in the encrypted database only after it opens the file, so it can be tried next time. Statement passwords are never put in backups.</li>
+<li>Settings such as theme, backup folder and schedule, kept in the app's private storage on your phone.</li>
+</ul>
+
+<h2>2. SMS permission</h2>
+<p>SMS reading is optional. Frugalu works without it, from statements and entries you add by hand. Before Android asks for the permission, Frugalu shows a full screen that explains what it reads and why. You can turn SMS reading off at any time in Vault, and remove the permission in your phone's App info. Frugalu never sends SMS. SMS content is not used for advertising, is not shared, and never leaves your phone through Frugalu.</p>
+
+<h2>3. How your data is protected</h2>
+<ul>
+<li>The database is encrypted with SQLCipher using a random 256-bit key. That key is protected by the Android Keystore on your phone.</li>
+<li>Your 24-word recovery phrase is that key. Frugalu shows it only after your fingerprint, face or screen lock, and blocks screenshots on that screen.</li>
+<li>Frugalu opts out of Android's automatic cloud backup and device-to-device transfer, so Google's backup does not copy Frugalu's data.</li>
+</ul>
+
+<h2>4. Backups</h2>
+<p>Backups are encrypted files (AES-GCM) that Frugalu writes only to a folder you choose, or to an app you pick with "Save a copy somewhere else" (for example a cloud drive app on your phone). If you save a backup to a cloud service, that service's own terms and privacy policy apply to the file. A backup can be opened only with your recovery phrase or your optional backup passphrase. We never have either, so we cannot read your backups or recover them if both are lost.</p>
+
+<h2>5. What Frugalu does not do</h2>
+<ul>
+<li>No internet access, no servers, no user accounts and no sign-in.</li>
+<li>No analytics, no advertising, no advertising IDs and no third-party tracking or crash-reporting services.</li>
+<li>No sale or sharing of your data.</li>
+</ul>
+
+<h2>6. Things you choose to share</h2>
+<p>Some features open Android's share sheet. Nothing is sent unless you pick an app and send it yourself:</p>
+<ul>
+<li><strong>Report a problem</strong> shows the exact text before you share it: what you type, the app version, Android version and phone model, and, if Frugalu crashed, a cleaned crash note. The crash note lists only error types and code locations; it never includes error messages, amounts, merchants, account digits or SMS text. It is kept on your phone until you share or delete it.</li>
+<li><strong>Share masked sample</strong> (for a bank SMS Frugalu couldn't read) shows the message with every digit changed to 9, every word that isn't standard bank wording replaced by letters of the same length, and e-mails, UPI IDs and links removed.</li>
+<li><strong>Tell a friend</strong> shares a short note about Frugalu, with nothing about your money.</li>
+</ul>
+<p>Whatever you send this way reaches us (or whoever you send it to) through the app you chose, such as email or WhatsApp, under that app's terms. We use reports sent to us only to answer you and fix Frugalu, and delete them when they are no longer needed.</p>
+
+<h2>7. Google Play</h2>
+<p>If you install Frugalu from Google Play, Google may collect crash and performance information through Android's own systems (Android vitals) under Google's privacy policy. Frugalu itself sends nothing.</p>
+
+<h2>8. Deleting your data</h2>
+<p>All data is on your phone, so you control it. You can delete single entries, use Vault &gt; Reset data, or uninstall Frugalu, which removes its database and settings from the phone. Backup files you saved stay where you saved them until you delete them. We hold no copy, so there is nothing to request from us.</p>
+
+<h2>9. Children</h2>
+<p>Frugalu is not meant for anyone under 18.</p>
+
+<h2>10. Your rights in India</h2>
+<p>Frugalu is designed so that we do not process your personal data. If you have a question or a grievance about privacy, including under the Digital Personal Data Protection Act, 2023, write to <a href="mailto:hello@frugalu.app">hello@frugalu.app</a>. We will reply within 30 days.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted at this address with a new effective date. If a change ever means data leaves your phone, Frugalu will ask you first in the app.</p>
+
+<footer>&copy; 2026 mave37 &middot; <a href="/">frugalu.app</a></footer>
+</main>
+</body>
+</html>
